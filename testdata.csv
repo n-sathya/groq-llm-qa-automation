@@ -1,0 +1,8 @@
+scenario_name,user_question,category
+Insurance Start,When does health insurance begin?,retrieval
+Friday Policy,Are we open on Fridays in August?,retrieval
+Singapore Status,What is happening with the Singapore office?,retrieval
+Dental Inquiry,Do we have dental coverage?,hallucination_trap
+Pet Policy,Can I bring my cat to the office?,hallucination_trap
+Tokyo Office,What is the address in Tokyo?,hallucination_trap
+Ambiguous Hours,What are the office hours?,ambiguity
