@@ -39,4 +39,4 @@ jobs:
       uses: actions/upload-artifact@v4
       with:
         name: Metrics-Execution-Audit-Report
-        path: Metrics_Audit_*.csv
+        path: Metrics_Audit *.csv
