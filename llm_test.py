@@ -1,7 +1,12 @@
 from groq import Groq
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
+key = os.getenv("GROQ_API_KEY")
 
 # 1. Initialize the Client
-client = Groq(api_key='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')
+client = Groq(api_key=key)
 
 # 2. Send a "Prompt" to the Model
 completion = client.chat.completions.create(
